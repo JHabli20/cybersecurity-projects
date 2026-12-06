@@ -1,73 +1,44 @@
-# 🛡️ Cybersecurity Projects Portfolio
+# Security Projects
 
-Welcome to my **Cybersecurity Projects Repository**.  
-This collection highlights **hands-on projects**.
+Hands-on lab and capstone projects from my cybersecurity and computer science studies. My current professional work (AI products and mobile apps) is private; see my [profile](https://github.com/JHabli20) and [apps-showcase](https://github.com/JHabli20/apps-showcase) for that.
 
-
----
-
-## 📑 Table of Contents
-1. [SOCaaS (SOC-as-a-Service)](#1-socaas-soc-as-a-service)
-2. [Secure Hotel Network (Packet Tracer)](#2-secure-hotel-network-packet-tracer)
-3. [Blockchain-Enabled Medical Report Management](#3-blockchain-enabled-medical-report-management)
-4. [About](#-about)
-
----
+| Project | What it shows | Tools |
+|---|---|---|
+| [SOCaaS (SOC-as-a-Service)](./SOCaaS) | A simulated managed SOC: monitoring, detection and incident response for a fictional client | Wazuh, Shuffle SOAR, Sysmon, Suricata, OpenEDR |
+| [Secure Hotel Network](./Secure%20Hotel%20Network%20Packet%20Tracer) | A segmented hotel network with a DMZ, firewalls and VPN | Cisco Packet Tracer, Cisco ASA |
+| Blockchain-Enabled Medical Report Management | A capstone research and development project for sharing medical reports with patient-controlled access | Ethereum smart contracts, IPFS, React, Web3 |
 
 ## 1. SOCaaS (SOC-as-a-Service)
 
-🔧 **Tools:**  
-![Wazuh](https://img.shields.io/badge/Wazuh-0B5FFF?style=for-the-badge&logo=wazuh&logoColor=white&labelColor=0B5FFF) 
-![Shuffle SOAR](https://img.shields.io/badge/Shuffle-F39C12?style=for-the-badge&logo=opsgenie&logoColor=white&labelColor=F39C12) 
-![Sysmon](https://img.shields.io/badge/Sysmon-7F8C8D?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=7F8C8D) 
-![Suricata](https://img.shields.io/badge/Suricata-E74C3C?style=for-the-badge&logo=suricata&logoColor=white&labelColor=E74C3C) 
-![OpenEDR](https://img.shields.io/badge/OpenEDR-86C90E?style=for-the-badge&logo=windows&logoColor=white&labelColor=86C90E)
+A simulated SOC-as-a-Service environment that practises real-world monitoring and incident response.
 
-A simulated **SOC-as-a-Service environment** demonstrating **real-world security monitoring & incident response**.
+- Designed a fictional client infrastructure: Windows endpoints, Active Directory, VPN and a SIEM
+- Built custom detection rules mapped to MITRE ATT&CK
+- Automated response playbooks for phishing, malware triage and IP reputation lookups
+- Deliverables: topology diagrams, customer profile, SOC workflow documents and incident reports
 
-- 🖥️ Designed a fictional client infrastructure (Windows endpoints + AD + VPN + SIEM).  
-- 📊 Built **custom detection rules** aligned with **MITRE ATT&CK**.  
-- 🤖 Automated playbooks for phishing, malware triage, and IP reputation lookups.  
-- 📂 Deliverables: topology diagrams, customer profile, SOC workflow docs, and incident reports.
-
----
+Tools: Wazuh, Shuffle SOAR, Sysmon, Suricata, OpenEDR.
 
 ## 2. Secure Hotel Network (Packet Tracer)
 
-🔧 **Tools:**  
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-PacketTracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=1BA0D7) 
+A secure hotel network architecture simulated in Cisco Packet Tracer.
 
-A secure **hotel network architecture**, simulated in **Cisco Packet Tracer**.
-
-- 🔐 Segmented departments across VLANs (Reception, HR, Sales, Admin, Store).  
-- 🌐 Deployed a **DMZ** with Web, DHCP, and DNS servers.  
-- 🔥 Configured **Cisco ASA firewalls** for layered security.  
-- 🔒 Implemented **VPN tunnels** for secure inter-floor communications.  
-- 📡 Centralized logging for monitoring and auditing.  
-
----
+- Department VLANs (Reception, HR, Sales, Admin, Store)
+- A DMZ with web, DHCP and DNS servers
+- Cisco ASA firewalls for layered security
+- VPN tunnels for secure inter-floor communication
+- Centralised logging for monitoring and auditing
 
 ## 3. Blockchain-Enabled Medical Report Management
 
-🔧 **Tools:**  
-![Blockchain](https://img.shields.io/badge/Blockchain-000000?style=for-the-badge&logo=blockchaindotcom&logoColor=white&labelColor=000000) 
-![SmartContracts](https://img.shields.io/badge/SmartContracts-F1C40F?style=for-the-badge&logo=ethereum&logoColor=000000&labelColor=F1C40F)
+A capstone research and development project that uses blockchain to address long-standing problems in electronic health records: fragmented data silos, breaches and poor interoperability. The write-up is in the Word report in this repository.
 
-A **capstone research and development project** that leverages blockchain to solve long-standing challenges in Electronic Health Records (EHRs): fragmented data silos, breaches, and lack of interoperability.
+- Decentralised design: Ethereum smart contracts with encrypted storage on IPFS for tamper-evident medical reports
+- Patient control: patients grant and revoke access for hospitals, pharmacies and labs through blockchain-based consent
+- Interoperability: HL7/FHIR-style schemas and APIs to connect hospital, pharmacy and lab systems
+- Security by design: audit logs, consent management and immutable records, designed to support HIPAA and GDPR requirements (this is a research prototype, not a certified system)
+- Stack: React dashboards, Web3.js and Ethers.js for blockchain access, Firebase or MongoDB for authentication, IPFS for distributed storage
 
-- 🏥 **Decentralized Architecture:** Combined **Ethereum smart contracts** with **IPFS encrypted storage** for tamper-proof medical reports.  
-- 🔑 **Patient Agency:** Patients remain true data owners, granting/revoking access to hospitals, pharmacies, and labs through blockchain-based consent.  
-- 📡 **Interoperability:** HL7/FHIR-compliant schemas and APIs ensure seamless integration across hospital, pharmacy, and lab systems.  
-- 🔒 **End-to-End Security:** Audit logs, consent management, and immutable records guarantee HIPAA/GDPR compliance.  
-- 🖥️ **Technology Stack:** ReactJS dashboards, Web3.js/Ethers.js for blockchain communication, Firebase/MongoDB for authentication, and IPFS for distributed storage.  
+## About
 
-This system transforms isolated health records into a **collaborative, patient-centered care network**, where all stakeholders securely share and access data in real time.
-
-## 📌 About
-
-This repository demonstrates my **practical skills in SOC operations, Blue Team defense, and security design**.  
-
-📬 **Let’s Connect:**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/jad-habli/) 
-
----
+These projects show my practical skills in SOC operations, blue team defence and secure network design. Contact: [LinkedIn](https://www.linkedin.com/in/jad-habli/)
