@@ -2,12 +2,7 @@
   <img src="assets/banner.svg" alt="Cybersecurity Projects" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SOC-Wazuh%20%7C%20Shuffle%20%7C%20Suricata-0EA5E9?style=flat-square" alt="SOC stack">
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-mapped_detections-DC2626?style=flat-square" alt="MITRE ATT&CK">
-  <img src="https://img.shields.io/badge/network-Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
-  <img src="https://img.shields.io/badge/blockchain-Ethereum%20%7C%20IPFS-6366F1?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum and IPFS">
-</p>
+<p align="center"><sub>Wazuh · Shuffle · Suricata · MITRE ATT&amp;CK · Cisco Packet Tracer · Ethereum · IPFS</sub></p>
 
 <p align="center">
   <a href="#soc-as-a-service">SOCaaS</a> ·
