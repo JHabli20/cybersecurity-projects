@@ -12,6 +12,14 @@
 
 Three projects from my computer science and cybersecurity studies, each built end to end: a managed SOC for a fictional law firm, a segmented hotel network, and a capstone on patient-controlled medical records. My current work is AI products and mobile apps. It is private, but you can see it on my [profile](https://github.com/JHabli20).
 
+### At a glance
+
+| | |
+|---|---|
+| **What it is** | Three study projects (2023 to 2025): a managed SOC, a segmented network and a blockchain capstone. |
+| **What it shows** | Detection rules mapped to MITRE ATT&CK, SOAR automation, network segmentation and secure design. |
+| **Stack** | Wazuh, Shuffle SOAR, Suricata, Sysmon, Cisco ASA, Packet Tracer, Ethereum, IPFS, React |
+
 | Project | What it shows | Tools |
 |---|---|---|
 | [SOC-as-a-Service](#soc-as-a-service) | Monitoring, detection and triage for a fictional client | Wazuh, Shuffle SOAR, Sysmon, Suricata, OpenEDR |
